@@ -1,0 +1,26 @@
+// Original RC7 2017 resources, extracted from the pristine x86 rc7.exe
+// (red default theme fallback). IDs and asset pixels are unchanged.
+#include <winresrc.h>
+#include "resource.h"
+
+IDB_SAVE_IN            BITMAP "assets\\bmp_122_30x30_24bpp.bmp"
+IDB_WORDWRAP_IN        BITMAP "assets\\bmp_123_30x30_24bpp.bmp"
+IDB_AUTO_IN            BITMAP "assets\\bmp_124_30x30_24bpp.bmp"
+IDB_GOOGLE_DRIVE_IN    BITMAP "assets\\bmp_125_30x30_24bpp.bmp"
+IDB_WOFLY_IN           BITMAP "assets\\bmp_126_30x30_24bpp.bmp"
+IDB_S_BUTTON_HOVER     BITMAP "assets\\bmp_127_100x23_24bpp.bmp"
+IDB_S_BUTTON_CLICKED   BITMAP "assets\\bmp_128_100x23_24bpp.bmp"
+IDI_APP                ICON   "assets\\icon_129.ico"
+IDB_MAINUI             BITMAP "assets\\bmp_130_339x328_32bpp.bmp"
+IDB_S_BUTTON_IDLE      BITMAP "assets\\bmp_131_100x23_24bpp.bmp"
+IDB_TEXTBOX            BITMAP "assets\\bmp_132_156x24_24bpp.bmp"
+IDB_KRYSTAL_IN         BITMAP "assets\\bmp_133_30x30_24bpp.bmp"
+IDW_SOUND              WAVE   "assets\\sound.wav"
+IDB_BUTTON_HOVER       BITMAP "assets\\bmp_136_95x25_24bpp.bmp"
+IDB_BUTTON_CLICKED     BITMAP "assets\\bmp_137_95x25_24bpp.bmp"
+IDB_BUTTON_IDLE        BITMAP "assets\\bmp_138_95x25_24bpp.bmp"
+IDB_HIDE_SIDE          BITMAP "assets\\bmp_139_39x328_24bpp.bmp"
+
+// Common Controls v6 manifest, identical dependency to the original rc7.exe
+// (no DPI awareness entries, exactly like the original).
+1 24 "app.manifest"
